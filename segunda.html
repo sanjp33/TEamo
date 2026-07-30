@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Mi Amor ❤️</title>
+    <link rel="stylesheet" href="stilo2.css">
+    <!-- Fuente romántica para los títulos -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="pantalla-segunda">
+
+        <!-- Luces colgantes superiores -->
+        <div class="luces-guirnalda"></div>
+
+        <!-- Corazones y Globos Flotantes 3D en el Fondo -->
+        <div class="decoracion-fondo">
+            <div class="corazon-3d c1">💖</div>
+            <div class="corazon-3d c2">💕</div>
+            <div class="corazon-3d c3">💗</div>
+            <div class="corazon-3d c4">💓</div>
+            <div class="corazon-3d c5">🎂</div>
+            <div class="corazon-3d c6">✨</div>
+            <div class="globos-grupo g-izq">🎈🎈</div>
+            <div class="globos-grupo g-der">🎈🎈</div>
+        </div>
+
+        <!-- ================= GALERÍA DE FOTOS EN LAS 4 ESQUINAS ================= -->
+        <div class="galeria-general" id="galeria-fotos">
+            
+            <!-- Esquina Superior Izquierda -->
+            <div class="polaroid foto-esquina top-left f1">
+                <div class="pin-rojo"></div>
+                <img src="imagen/imagen7.jpeg" alt="Recuerdo 1">
+            </div>
+            <div class="polaroid foto-esquina top-left f2">
+                <div class="pin-rojo"></div>
+                <img src="imagen/imagen8.jpeg" alt="Recuerdo 2">
+            </div>
+
+            <!-- Esquina Superior Derecha -->
+            <div class="polaroid foto-esquina top-right f3">
+                <div class="pin-rojo"></div>
+                <img src="imagen/imagen9.jpeg" alt="Recuerdo 3">
+            </div>
+            <div class="polaroid foto-esquina top-right f4">
+                <div class="pin-rojo"></div>
+                <img src="imagen/imagen10.jpeg" alt="Recuerdo 4">
+            </div>
+
+            <!-- Esquina Inferior Izquierda -->
+            <div class="polaroid foto-esquina bottom-left f5">
+                <div class="pin-rojo"></div>
+                <img src="imagen/imagen11.jpeg" alt="Recuerdo 5">
+            </div>
+            <div class="polaroid foto-esquina bottom-left f6">
+                <div class="pin-rojo"></div>
+                <img src="imagen/imagen13.jpeg" alt="Recuerdo 6">
+            </div>
+
+            <!-- Esquina Inferior Derecha -->
+            <div class="polaroid foto-esquina bottom-right f7">
+                <div class="pin-rojo"></div>
+                <img src="imagen/imagen15.jpeg" alt="Recuerdo 7">
+            </div>
+            <div class="polaroid foto-esquina bottom-right f8">
+                <div class="pin-rojo"></div>
+                <img src="imagen/imagen16.jpeg" alt="Recuerdo 8">
+            </div>
+
+        </div>
+
+        <!-- ================= TARJETA CENTRAL CON ENCAJE ================= -->
+        <div class="tarjeta-mensaje">
+            <div class="borde-encaje">
+                
+                <h1 id="saludo-titulo">¡Feliz Cumpleaños, Mi Amor! 🎉❤️</h1>
+                <div class="divisor-corazon">❥ • 💛 • ❥</div>
+
+                <!-- Botón inicial -->
+                <button id="btn-revelar" class="boton-amor">Presiona aquí, mi vida 💌</button>
+
+                <!-- Mensaje Oculto -->
+                <div id="mensaje-carta" class="mensaje-oculto">
+                    <p>
+                        Hoy es un gran día, un día muy importante para ti, mi amor. Hoy cumples 18 añitos. Le doy gracias a Dios porque estás conmigo y espero poder estar presente en todos los cumpleaños de tu vida, a tu lado, mi amor.
+                    </p>
+                    <p>
+                        Eres lo mejor que me ha pasado; solo contigo vivo lo que es el verdadero amor. Te amo con todo mi ser y con todo mi corazón. Eres mi mundo y estar contigo es la felicidad plena. 
+                    </p>
+                    <p>
+                        Aún si no estoy físicamente a tu lado, sabes que sí estoy en tu cumpleaños con este pequeño regalo que te estoy haciendo, amor. Espero que este día sea tan feliz y que la pases de lo mejor con todas las personas que te quieren y te aprecian.
+                    </p>
+                    <p class="texto-destacado">
+                        ¡Te amo mucho, mi amor, y feliz cumpleañossssss! 🎂✨
+                    </p>
+
+                    <button id="btn-siguiente-3" class="boton-amor btn-continuar">Continuar a la tercera parte ➡️</button>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Script de control -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const nombre = localStorage.getItem('nombreNovia');
+            if (nombre) {
+                document.getElementById('saludo-titulo').textContent = `¡Feliz Cumpleaños, ${nombre}! 🎉❤️`;
+            }
+
+            const btnRevelar = document.getElementById('btn-revelar');
+            const mensajeCarta = document.getElementById('mensaje-carta');
+            const galeriaFotos = document.getElementById('galeria-fotos');
+
+            btnRevelar.addEventListener('click', () => {
+                btnRevelar.style.display = 'none';
+                mensajeCarta.classList.add('mostrar-mensaje');
+                galeriaFotos.classList.add('activar-fotos');
+            });
+
+            const btnSiguiente = document.getElementById('btn-siguiente-3');
+            btnSiguiente.addEventListener('click', () => {
+                window.location.href = 'tercera.html';
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,259 @@
+/* ==========================================
+   ESTILOS ESTILO IMAGEN - FONDO VINO TINTO & POLAROIDS
+   ========================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.pantalla-segunda {
+    position: relative;
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+    /* Fondo Borgoña / Vino Tinto elegante con degrades */
+    background: radial-gradient(circle at center, #6b0f24 0%, #420412 50%, #1c0006 100%);
+    overflow: hidden;
+}
+
+/* --- Luces colgantes --- */
+.luces-guirnalda {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: radial-gradient(circle, #ffeaa7 3px, transparent 4px) repeat-x;
+    background-size: 30px 30px;
+    opacity: 0.8;
+    filter: drop-shadow(0 0 6px #fdcb6e);
+    z-index: 2;
+}
+
+/* --- Elementos Flotantes (Corazones y Globos) --- */
+.decoracion-fondo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.corazon-3d {
+    position: absolute;
+    font-size: 2.2rem;
+    filter: drop-shadow(0 5px 15px rgba(255, 105, 180, 0.4));
+    animation: flotar 5s infinite ease-in-out alternate;
+}
+
+.c1 { top: 12%; left: 42%; animation-delay: 0s; }
+.c2 { top: 20%; right: 38%; animation-delay: 1s; }
+.c3 { bottom: 18%; left: 40%; animation-delay: 2s; }
+.c4 { bottom: 12%; right: 42%; animation-delay: 1.5s; }
+.c5 { top: 50%; left: 32%; animation-delay: 2.5s; }
+.c6 { top: 50%; right: 32%; animation-delay: 0.8s; }
+
+.globos-grupo {
+    position: absolute;
+    font-size: 3.5rem;
+    filter: drop-shadow(0 8px 20px rgba(0,0,0,0.5));
+    animation: flotar 4s infinite ease-in-out alternate;
+}
+.g-izq { top: 30%; left: 28%; }
+.g-der { top: 30%; right: 28%; }
+
+@keyframes flotar {
+    0% { transform: translateY(0) scale(1) rotate(0deg); }
+    100% { transform: translateY(-18px) scale(1.1) rotate(6deg); }
+}
+
+/* ================= POLAROIDS EN LAS 4 ESQUINAS ================= */
+.galeria-general {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.polaroid {
+    position: absolute;
+    background: #ffffff;
+    padding: 10px 10px 30px 10px; /* Borde inferior ancho estilo Polaroid */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+    border-radius: 4px;
+    width: 140px; /* Tamaño más grande para destacar */
+    height: 165px;
+    opacity: 0;
+    transition: all 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.polaroid img {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+/* Chincheta / Pin Rojo en cada foto */
+.pin-rojo {
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 16px;
+    height: 16px;
+    background: radial-gradient(circle at 30% 30%, #ff4d6d, #800f2f);
+    border-radius: 50%;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.6);
+    z-index: 10;
+}
+
+/* --- Posiciones por Esquinas --- */
+.top-left { top: -200px; left: -200px; }
+.top-right { top: -200px; right: -200px; }
+.bottom-left { bottom: -200px; left: -200px; }
+.bottom-right { bottom: -200px; right: -200px; }
+
+/* Animación al Revelar las Fotos */
+.galeria-general.activar-fotos .f1 { top: 25px; left: 25px; transform: rotate(-8deg); opacity: 1; animation: pingEfecto 4s infinite ease-in-out 0.5s; }
+.galeria-general.activar-fotos .f2 { top: 70px; left: 145px; transform: rotate(6deg); opacity: 1; animation: pingEfecto 4.5s infinite ease-in-out 1s; }
+
+.galeria-general.activar-fotos .f3 { top: 25px; right: 25px; transform: rotate(7deg); opacity: 1; animation: pingEfecto 4.2s infinite ease-in-out 0.8s; }
+.galeria-general.activar-fotos .f4 { top: 70px; right: 145px; transform: rotate(-5deg); opacity: 1; animation: pingEfecto 4.8s infinite ease-in-out 1.2s; }
+
+.galeria-general.activar-fotos .f5 { bottom: 25px; left: 25px; transform: rotate(5deg); opacity: 1; animation: pingEfecto 4.3s infinite ease-in-out 0.7s; }
+.galeria-general.activar-fotos .f6 { bottom: 70px; left: 145px; transform: rotate(-9deg); opacity: 1; animation: pingEfecto 3.9s infinite ease-in-out 1.4s; }
+
+.galeria-general.activar-fotos .f7 { bottom: 25px; right: 25px; transform: rotate(-6deg); opacity: 1; animation: pingEfecto 4.1s infinite ease-in-out 0.9s; }
+.galeria-general.activar-fotos .f8 { bottom: 70px; right: 145px; transform: rotate(8deg); opacity: 1; animation: pingEfecto 4.6s infinite ease-in-out 1.3s; }
+
+/* Efecto Aparecer / Desaparecer (Ping) Continuo */
+@keyframes pingEfecto {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1) rotate(var(--rotacion, 0deg));
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7), 0 0 15px rgba(255, 77, 109, 0.5);
+    }
+    50% {
+        opacity: 0.35;
+        transform: scale(0.92) rotate(var(--rotacion, 0deg));
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+}
+
+/* ================= TARJETA PRINCIPAL CON ENCAJE ================= */
+.tarjeta-mensaje {
+    position: relative;
+    z-index: 10;
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(255, 182, 193, 0.3);
+    max-width: 520px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* Borde de encaje punteado estilo festivo */
+.borde-encaje {
+    border: 3px dashed #d4a373;
+    outline: 8px solid #ffffff;
+    border-radius: 12px;
+    padding: 2.2rem 1.8rem;
+    background: #fffbf7;
+    text-align: center;
+}
+
+.tarjeta-mensaje h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.8rem;
+    color: #800f2f;
+    margin-bottom: 0.3rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.divisor-corazon {
+    color: #c77dff;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Botón Romántico estilo Dorado/Pastel */
+.boton-amor {
+    background: linear-gradient(135deg, #ff758f, #c77dff);
+    color: #ffffff;
+    border: none;
+    padding: 0.9rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(255, 117, 143, 0.4);
+    transition: all 0.3s ease;
+}
+
+.boton-amor:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(255, 117, 143, 0.7);
+}
+
+.mensaje-oculto {
+    display: none;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.mensaje-oculto.mostrar-mensaje {
+    display: block;
+    opacity: 1;
+}
+
+.mensaje-oculto p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #4a4a4a;
+    margin-bottom: 1.2rem;
+    text-align: justify;
+}
+
+.mensaje-oculto p.texto-destacado {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #a4133c;
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.btn-continuar {
+    margin-top: 1.5rem;
+    width: 100%;
+    background: linear-gradient(135deg, #a4133c, #590d22) !important;
+}
+
+/* Adaptación para pantallas de teléfonos móviles */
+@media (max-width: 600px) {
+    .polaroid {
+        width: 100px;
+        height: 125px;
+        padding: 6px 6px 20px 6px;
+    }
+    .polaroid img {
+        height: 90px;
+    }
+    .tarjeta-mensaje h1 {
+        font-size: 2.2rem;
+    }
+}

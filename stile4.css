@@ -1,0 +1,192 @@
+/* ==========================================
+   CUARTA PARTE - TEMÁTICA DE CUPIDOS Y PAREJA
+   ========================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.pantalla-cuarta {
+    position: relative;
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+    background: radial-gradient(circle, #800f2f 0%, #590d22 50%, #2b0712 100%);
+    overflow: hidden;
+}
+
+/* --- Lluvia de Corazones de Fondo --- */
+.lluvia-corazones {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.lluvia-corazones span {
+    position: absolute;
+    font-size: 1.8rem;
+    opacity: 0.5;
+    animation: caer 6s infinite linear;
+}
+
+.lluvia-corazones span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.lluvia-corazones span:nth-child(2) { left: 25%; animation-delay: 2s; }
+.lluvia-corazones span:nth-child(3) { left: 45%; animation-delay: 4s; }
+.lluvia-corazones span:nth-child(4) { left: 65%; animation-delay: 1s; }
+.lluvia-corazones span:nth-child(5) { left: 80%; animation-delay: 3s; }
+.lluvia-corazones span:nth-child(6) { left: 90%; animation-delay: 5s; }
+
+@keyframes caer {
+    0% { transform: translateY(-50px) rotate(0deg); opacity: 0.8; }
+    100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}
+
+/* --- Esquinas con Flores y Cupidos --- */
+.esquina-romantica {
+    position: absolute;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    pointer-events: none;
+}
+
+.flor-img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    filter: drop-shadow(0 5px 15px rgba(255, 77, 109, 0.6));
+}
+
+.cupido {
+    font-size: 2.2rem;
+    animation: flotarCupido 3s infinite ease-in-out alternate;
+}
+
+.top-left { top: 15px; left: 15px; }
+.top-right { top: 15px; right: 15px; }
+.bottom-left { bottom: 15px; left: 15px; }
+.bottom-right { bottom: 15px; right: 15px; }
+
+@keyframes flotarCupido {
+    0% { transform: translateY(0) scale(1); }
+    100% { transform: translateY(-10px) scale(1.15); }
+}
+
+/* --- Tarjeta Principal de Pareja --- */
+.tarjeta-cuarta {
+    position: relative;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.95);
+    border: 3px solid #ff4d6d;
+    padding: 2.5rem 2rem;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7), 0 0 25px rgba(255, 77, 109, 0.5);
+    text-align: center;
+    max-width: 550px;
+    width: 90%;
+    margin: 50px auto;
+}
+
+.titulo-romantico {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+    color: #a4133c;
+    margin-bottom: 0.2rem;
+}
+
+.subtitulo {
+    font-size: 0.95rem;
+    color: #590d22;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+/* Botón Cupido */
+.boton-cupido {
+    background: linear-gradient(135deg, #ff4d6d, #c77dff);
+    color: #ffffff;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(255, 77, 109, 0.5);
+    transition: all 0.3s ease;
+}
+
+.boton-cupido:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(255, 77, 109, 0.8);
+}
+
+/* Contenido Oculto y Animado */
+.contenido-oculto {
+    display: none;
+    opacity: 0;
+}
+
+.contenido-oculto.mostrar-contenido {
+    display: block;
+    opacity: 1;
+    animation: aparicionRomantica 1.2s ease-in-out;
+}
+
+.marco-pareja {
+    margin: 1.5rem auto;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    padding: 6px;
+    background: linear-gradient(135deg, #ff4d6d, #ffb703);
+    box-shadow: 0 0 25px rgba(255, 77, 109, 0.6);
+}
+
+.foto-pareja {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #fff;
+}
+
+.mensaje-amor p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #333333;
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+.texto-eterno {
+    font-size: 1.2rem !important;
+    font-weight: bold;
+    color: #a4133c !important;
+    text-align: center !important;
+    margin-top: 1.5rem;
+}
+
+@keyframes aparicionRomantica {
+    0% { opacity: 0; transform: scale(0.8) translateY(20px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@media (max-width: 600px) {
+    .flor-img { width: 65px; height: 65px; }
+    .cupido { font-size: 1.8rem; }
+    .titulo-romantico { font-size: 2.3rem; }
+    .marco-pareja { width: 160px; height: 160px; }
+}

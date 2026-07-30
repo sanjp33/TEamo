@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Amor ❤️</title>
+    <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+    <!-- PRIMERA PARTE: Entrada / Bienvenida -->
+    <section id="seccion-inicio" class="pantalla-inicio">
+        
+        <!-- Ruleta de imágenes de fondo -->
+        <div class="contenedor-ruleta">
+            <div class="ruleta">
+                <div class="item-ruleta" style="--i: 1;"><img src="imagen/imagen1.jpeg" alt="Recuerdo 1"></div>
+                <div class="item-ruleta" style="--i: 2;"><img src="imagen/imagen2.jpeg" alt="Recuerdo 2"></div>
+                <div class="item-ruleta" style="--i: 3;"><img src="imagen/imagendefondo3.jpeg" alt="Recuerdo 3"></div>
+                <div class="item-ruleta" style="--i: 4;"><img src="imagen/imagen4.jpeg" alt="Recuerdo 4"></div>
+                <div class="item-ruleta" style="--i: 5;"><img src="imagen/imagen5.jpeg" alt="Recuerdo 5"></div>
+                <div class="item-ruleta" style="--i: 6;"><img src="imagen/imagen6.jpeg" alt="Recuerdo 6"></div>
+            </div>
+        </div>
+
+        <!-- Capa sobre la ruleta para contraste de lectura -->
+        <div class="superposicion-amor"></div>
+
+        <!-- Tarjeta de entrada central -->
+        <div class="tarjeta-bienvenida">
+            <h1>¡Hola, mi vida! ❤️</h1>
+            <p>Ingresa tu nombre para descubrir tu sorpresa de cumpleaños:</p>
+            
+            <form id="formulario-inicio">
+                <input type="text" id="nombre-novia" placeholder="Escribe tu nombre aquí..." required autocomplete="off">
+                <button type="submit">Entrar a tu regalo ✨</button>
+            </form>
+        </div>
+
+    </section>
+
+    <script src="stile.js"></script>
+</body>
+</html>

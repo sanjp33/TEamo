@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Historia de Amor ❤️</title>
+    <link rel="stylesheet" href="stile4.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="pantalla-cuarta">
+
+        <!-- Lluvia de corazones de fondo -->
+        <div class="lluvia-corazones">
+            <span>💖</span><span>❤️</span><span>💕</span><span>💗</span>
+            <span>🌹</span><span>💖</span><span>✨</span><span>💕</span>
+        </div>
+
+        <!-- ESQUINAS ROMÁNTICAS (Flores + Cupidos) -->
+        <div class="esquina-romantica top-left">
+            <span class="cupido">👼</span>
+            <img src="imagen/flor1.jpeg" alt="Flor 1" class="flor-img" onerror="this.src='https://cdn-icons-png.flaticon.com/512/744/744546.png'">
+        </div>
+
+        <div class="esquina-romantica top-right">
+            <span class="cupido">👼</span>
+            <img src="imagen/flor2.jpeg" alt="Flor 2" class="flor-img" onerror="this.src='https://cdn-icons-png.flaticon.com/512/744/744546.png'">
+        </div>
+
+        <div class="esquina-romantica bottom-left">
+            <span class="cupido">🏹</span>
+            <img src="imagen/flor4.jpeg" alt="Flor 3" class="flor-img" onerror="this.src='https://cdn-icons-png.flaticon.com/512/744/744546.png'">
+        </div>
+
+        <div class="esquina-romantica bottom-right">
+            <span class="cupido">💘</span>
+            <img src="imagen/flor5.jpeg" alt="Flor 4" class="flor-img" onerror="this.src='https://cdn-icons-png.flaticon.com/512/744/744546.png'">
+        </div>
+         <div class="esquina-romantica bottom-right">
+            <span class="cupido">💘</span>
+            <img src="imagen/flor6.jpeg" alt="Flor 4" class="flor-img" onerror="this.src='https://cdn-icons-png.flaticon.com/512/744/744546.png'">
+        </div>
+
+
+        <!-- TARJETA PRINCIPAL DEL AMOR -->
+        <div class="tarjeta-cuarta">
+            <h1 class="titulo-romantico">Tú y Yo Por Siempre 👩‍❤️‍👨</h1>
+            <p class="subtitulo">El capítulo más hermoso de mi vida eres tú</p>
+
+            <!-- Botón Inicial -->
+            <button id="btn-revelar-4" class="boton-cupido">Abrir la sorpresa final 💘✨</button>
+
+            <!-- REGALO OCULTO (Foto especial + Texto) -->
+            <div id="contenido-sorpresa" class="contenido-oculto">
+                
+                <!-- Foto Principal de Pareja -->
+                <div class="marco-pareja">
+                    <img src="imagen/florfondo3.jpeg" alt="Nuestra Foto de Pareja" class="foto-pareja">
+                </div>
+
+                <!-- Tu mensaje romántico -->
+                <div class="mensaje-amor">
+                    <p>
+                        "Amor mio de mi vida, este detalle chiquito amor lo hice pensando en cada momento especial a tu lado. Gracias por llegar a mi vida, por enseñarme lo bonito que es amar y por hacerme el hombre más feliz del mundo. aun amor de todo lo que pasamos aun te amo mas q el primer dia que te vi aun si peliamos aun con malos entendidos no dejo de pensar diariamente estoy tan enamorado de ti que no puedo vivir sin verte eres mi felicidad en dias oscuros solo con verte solo con admirar lo hermosa q eres se me acelera el corazon que seria de mi sin ti, eres mi mundo eres mi existencia plena te amo con todo mi corazon amor mio."
+                    </p>
+                    <p>
+                        "Quiero caminar a tu lado en cada etapa, celebrar todos tus cumpleaños aun si este año no se pueda amorse q el siguiente se podra y estaremos juntos amor celebrendo con todo el amor q te tengo amor, este es un pequeñito detalle vas a ver el lunes lo siguiente u otra aparte del regalo espero q te haga feliz y q esa hermosa sonrisa ilumine mis ojos y me caliente el corazon con tu hermosura amor, recuerda siempre lo mucho que te amo y te valoro y lucho por poder merecerte amor . Eres mi presente y mi futuro perfecto solo tu y yo simpre amor."
+                    </p>
+                    <p class="texto-eterno">
+                        Te amo con todo mi corazon amor,eres mi mundo mi todo amor mio "Feliz Dia amorrrrrrr"
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Script de control -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btnRevelar = document.getElementById('btn-revelar-4');
+            const contenido = document.getElementById('contenido-sorpresa');
+
+            btnRevelar.addEventListener('click', () => {
+                btnRevelar.style.display = 'none';
+                contenido.classList.add('mostrar-contenido');
+            });
+        });
+    </script>
+
+</body>
+</html>

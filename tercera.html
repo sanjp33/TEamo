@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Camino Especial ❤️</title>
+    <link rel="stylesheet" href="stile3.css">
+</head>
+<body>
+
+    <section class="pantalla-tercera">
+        
+        <!-- Camino de Luces Brillantes -->
+        <div class="camino-luces">
+            <span class="luz"></span>
+            <span class="luz"></span>
+            <span class="luz"></span>
+            <span class="luz"></span>
+            <span class="luz"></span>
+            <span class="luz"></span>
+            <span class="luz"></span>
+            <span class="luz"></span>
+        </div>
+
+        <!-- Mosaico de las 12 Fotos alrededor -->
+        <div class="mosaico-fotos" id="mosaico-fotos">
+            <!-- Cambia las imágenes foto1.jpg hasta foto12.jpg por tus fotos reales -->
+            <img src="imagen/imagen17.jpeg" alt="Recuerdo 1" class="foto-sorpresa f1">
+            <img src="imagen/imagen18.jpeg" alt="Recuerdo 2" class="foto-sorpresa f2">
+            <img src="imagen/imagen19.jpeg" alt="Recuerdo 3" class="foto-sorpresa f3">
+            <img src="imagen/imagen20.jpeg" alt="Recuerdo 4" class="foto-sorpresa f4">
+            <img src="imagen/imagen21.jpeg" alt="Recuerdo 5" class="foto-sorpresa f5">
+            <img src="imagen/imagen22.jpeg" alt="Recuerdo 6" class="foto-sorpresa f6">
+            <img src="imagen/imagen23.jpeg" alt="Recuerdo 7" class="foto-sorpresa f7">
+            <img src="imagen/imagen24.jpeg" alt="Recuerdo 8" class="foto-sorpresa f8">
+            <img src="imagen/imagen25.jpeg" alt="Recuerdo 9" class="foto-sorpresa f9">
+            <img src="imagen/imagen26.jpeg" alt="Recuerdo 10" class="foto-sorpresa f10">
+            <img src="imagen/imagen27.jpeg" alt="Recuerdo 11" class="foto-sorpresa f11">
+            <img src="imagen/imagen28.jpeg" alt="Recuerdo 12" class="foto-sorpresa f12">
+        </div>
+
+        <!-- Tarjeta Principal del Centro -->
+        <div class="tarjeta-tercera">
+            
+            <!-- Imagen guía al final del camino -->
+            <div class="contenedor-foto-guia" id="foto-guia">
+                <img src="imagen/imagendefondo3.jpeg" alt="Nuestra Foto Especial" class="foto-guia">
+            </div>
+
+            <!-- Botón Inicial abajo de la imagen -->
+            <button id="btn-revelar-3" class="boton-amor">Presiona aquí, mi amor ✨</button>
+
+            <!-- Mensaje Final en el centro (Oculto hasta presionar el botón) -->
+            <div id="mensaje-final" class="mensaje-oculto">
+                <h2>Hola amor ❤️</h2>
+                
+                <p>
+                    Este es el final de tu primer pequeño regalo; sé que es pequeñito, pero es el primero, mi amor. Espero que te haya gustado mucho, lo hice especialmente para ti porque eres lo que más amo en este mundo. Si te hice feliz, yo soy infinitamente feliz, porque con tu risa todo es mejor.
+                </p>
+                <p>
+                    Con solo verte, mi vida tiene ese brillo que tanto amo, ese brillo que me hace querer ser mejor. Eres tú, mi amor, porque tú me enseñaste lo feliz que puedo llegar a ser a tu lado.
+                </p>
+                <p>
+                    Recuerdo todo lo que he vivido contigo: el primer momento en que te vi, el primer beso, la primera caminata juntos, los primeros besos cuando te iba a buscar a La Recolección... Lo recuerdo absolutamente todo porque para mí eres lo más importante que tengo en la vida, y eso será para siempre, mi amor.
+                </p>
+                <p>
+                    Espero que los cumplas muy feliz y que este día sea el más feliz de todos.
+                </p>
+                <p class="texto-destacado">
+                    ¡¡¡Feliz cumpleaños, mi amorrrrrrr!!! 🎂🎉💖
+                </p>
+
+                <!-- Botón para la 4ta y última parte -->
+                <button id="btn-ir-cuarta" class="boton-amor btn-continuar">Ver la sorpresa final 🎁 ➡️</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const btnRevelar = document.getElementById('btn-revelar-3');
+            const mensajeFinal = document.getElementById('mensaje-final');
+            const mosaico = document.getElementById('mosaico-fotos');
+            const btnCuarta = document.getElementById('btn-ir-cuarta');
+
+            btnRevelar.addEventListener('click', () => {
+                // Ocultar botón inicial
+                btnRevelar.style.display = 'none';
+
+                // Mostrar el texto final
+                mensajeFinal.classList.add('mostrar-mensaje');
+
+                // Desplegar las 12 imágenes alrededor
+                mosaico.classList.add('activar-mosaico');
+            });
+
+            // Enlace a la cuarta parte
+            btnCuarta.addEventListener('click', () => {
+                window.location.href = 'cuarta.html';
+            });
+        });
+    </script>
+
+</body>
+</html>
